@@ -1,4 +1,4 @@
-// Q5:for question 5 see console...
+
 // Q6:Make use of alerts in your new/existing HTML & CSS
 // project.
 alert( "welcome to new webpage")
